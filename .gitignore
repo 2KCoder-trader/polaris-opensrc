@@ -1,0 +1,74 @@
+# --- Secrets / credentials ---
+.env
+.env.*
+!.env.example
+*.env
+credentials*.json
+token*.json
+access_token*
+*_secret*
+*.pem
+*.key
+
+# --- Personal / runtime data ---
+projects.json
+task_list.json
+task_list*.json
+temp_task_list*.json
+downloads/
+eval_results/
+**/data_cache/
+*.csv
+
+# --- Screenshots / media ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+.screenshot/
+**/.screenshot
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+**/.venv
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Logs / temp ---
+*.log
+logs/
+*.tmp
+*.bak
